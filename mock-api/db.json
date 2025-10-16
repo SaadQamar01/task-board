@@ -1,0 +1,112 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@taskboard.com",
+      "password": "password123",
+      "name": "Admin User"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Complete project documentation",
+      "description": "Write comprehensive documentation for the TaskBoard project including setup instructions and API documentation.",
+      "status": "pending",
+      "priority": "high",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2025-10-16T22:16:35.495Z",
+      "userId": 1
+    },
+    {
+      "id": "2",
+      "title": "Implement user authentication...",
+      "description": "Set up login and registration functionality with JWT tokens.",
+      "status": "completed",
+      "priority": "medium",
+      "createdAt": "2024-01-14T09:00:00Z",
+      "updatedAt": "2025-10-16T22:34:21.081Z",
+      "userId": 1
+    },
+    {
+      "id": "3",
+      "title": "Design mobile UI components",
+      "description": "Create reusable UI components for the mobile application.",
+      "status": "pending",
+      "priority": "medium",
+      "createdAt": "2024-01-13T14:00:00Z",
+      "updatedAt": "2025-10-16T22:53:53.018Z",
+      "userId": 1
+    },
+    {
+      "id": "4",
+      "title": "Write unit tests...",
+      "description": "Add comprehensive unit tests for all components and utilities….",
+      "status": "pending",
+      "priority": "high",
+      "createdAt": "2024-01-12T11:00:00Z",
+      "updatedAt": "2025-10-16T22:53:43.085Z",
+      "userId": 1
+    },
+    {
+      "id": "5ae6",
+      "title": "Test123",
+      "description": "Test",
+      "priority": "medium",
+      "status": "pending",
+      "createdAt": "2025-10-16T22:00:39.620Z",
+      "updatedAt": "2025-10-16T22:16:37.095Z",
+      "userId": 1
+    },
+    {
+      "id": "c98b",
+      "title": "Test11",
+      "description": "",
+      "priority": "low",
+      "status": "pending",
+      "createdAt": "2025-10-16T22:08:22.844Z",
+      "updatedAt": "2025-10-16T22:08:22.844Z",
+      "userId": 1
+    },
+    {
+      "id": "6e8a",
+      "title": "Test22",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "createdAt": "2025-10-16T22:08:34.160Z",
+      "updatedAt": "2025-10-16T22:08:34.160Z",
+      "userId": 1
+    },
+    {
+      "id": "4903",
+      "title": "Test33",
+      "description": "",
+      "priority": "medium",
+      "status": "pending",
+      "createdAt": "2025-10-16T22:08:56.051Z",
+      "updatedAt": "2025-10-16T22:08:56.051Z",
+      "userId": 1
+    },
+    {
+      "id": "0a56",
+      "title": "Demo 2",
+      "description": "Test demo",
+      "priority": "high",
+      "status": "pending",
+      "createdAt": "2025-10-16T22:17:13.691Z",
+      "updatedAt": "2025-10-16T22:20:32.568Z",
+      "userId": 1
+    },
+    {
+      "id": "2c71",
+      "title": "test 1.1",
+      "description": "",
+      "priority": "medium",
+      "status": "completed",
+      "createdAt": "2025-10-16T22:43:15.533Z",
+      "updatedAt": "2025-10-16T22:43:43.528Z",
+      "userId": 1
+    }
+  ]
+}
